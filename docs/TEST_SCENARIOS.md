@@ -22,3 +22,7 @@ Use fictional alerts and placeholder account identifiers only. These are test **
 5. Reconcile the resulting ledger manually. Test separately for each bank's changing notification templates.
 
 Never use real account identifiers or bank statements as public test fixtures.
+
+## Configurable bank regression
+
+Run `node scripts/test_bank_parser.mjs` for synthetic new-bank, exact-address, custom-rule, spoofed-domain, balance-only, non-NGN, conflicting-direction, exception, duplicate and potential-transfer checks. A bank's real notification format and the user's n8n, Gmail and Sheets credentials must still be tested in the user's own instance.
