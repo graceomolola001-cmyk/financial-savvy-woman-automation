@@ -31,3 +31,8 @@ jobs:
               assert isinstance(doc.get('connections'), dict), f'{path}: connections missing'
               print(f'{path}: {len(doc["nodes"])} nodes validated')
           PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exercise configurable bank parser and transfer matching
+        run: node scripts/test_bank_parser.mjs
